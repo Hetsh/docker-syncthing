@@ -1,5 +1,5 @@
-FROM hetsh/alpine:20261128-1
-ARG LAST_UPGRADE="2026-12-13T16:14:05+01:00"
+FROM hetsh/alpine:20261128-2
+ARG LAST_UPGRADE="2026-12-20T13:30:37+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
 		syncthing=2.1.7-r0
